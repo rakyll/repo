@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "datanorm"
+version = "0.1.0"
+description = "Stdlib-only Python 3 CLI for cleaning, normalizing, and converting CSV, TSV, JSON, and JSONL datasets."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+datanorm = "datanorm.cli:main"
