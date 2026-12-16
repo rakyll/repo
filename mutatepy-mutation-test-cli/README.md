@@ -1,6 +1,6 @@
 # MutatePy (`mutatepy`)
 
-A zero-dependency Python 3 standard-library CLI for AST-based mutation testing against `unittest` suites, complementing `testgap-python-audit-cli-01b8596a-ceb`.
+A zero-dependency Python 3 standard-library CLI for AST-based mutation testing against `unittest` suites, complementing `testgap-python-audit-cli`.
 
 MutatePy parses target Python source files using `ast`, generates single-point mutants across four operator categories, and runs your `unittest` suite against each mutant in an isolated temporary copy of your project—never modifying your original source files.
 

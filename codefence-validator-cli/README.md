@@ -1,6 +1,6 @@
 # fencecheck
 
-`fencecheck` is a zero-dependency, Python standard-library CLI that validates fenced code blocks in Markdown files and reports accurate `file:line` diagnostics. It complements `docdrift` (`docdrift-code-doc-linter-cli-7c7d9b07-f67`) by checking that embedded code examples are syntactically valid.
+`fencecheck` is a zero-dependency, Python standard-library CLI that validates fenced code blocks in Markdown files and reports accurate `file:line` diagnostics. It complements `docdrift` (`docdrift-code-doc-linter-cli`) by checking that embedded code examples are syntactically valid.
 
 ## Supported Languages
 

@@ -1,6 +1,6 @@
 # BenchGuard Regression CLI (`benchguard`)
 
-A zero-dependency, Python 3 stdlib CLI for benchmarking Python callables and scripts, recording JSON/JSONL baselines, detecting performance or memory regressions, and emitting flat JSONL directly compatible with `termchart` (`termchart-data-plotter-cli-b2ff9497-50b`).
+A zero-dependency, Python 3 stdlib CLI for benchmarking Python callables and scripts, recording JSON/JSONL baselines, detecting performance or memory regressions, and emitting flat JSONL directly compatible with `termchart` (`termchart-data-plotter-cli`).
 
 ## Features
 
