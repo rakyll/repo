@@ -1,0 +1,123 @@
+{
+  "name": "clispec-self-contract",
+  "command": ["python3", "-m", "clispec"],
+  "timeout": 10.0,
+  "cases": [
+    {
+      "name": "version-flag",
+      "args": ["--version"],
+      "expect": {
+        "exit_code": 0,
+        "stdout": {
+          "regex": "^clispec [0-9]+\\.[0-9]+\\.[0-9]+\\r?\\n$"
+        },
+        "stderr": {
+          "equals": ""
+        }
+      }
+    },
+    {
+      "name": "passing-suite-json-report",
+      "args": ["sub_suite.json", "--format", "json"],
+      "files": {
+        "sub_suite.json": "{\"name\": \"inner-pass\", \"cases\": [{\"name\": \"echo-ok\", \"command\": [\"python3\", \"-c\", \"import sys; print(sys.stdin.read().strip())\"], \"stdin\": \"hello clispec\", \"expect\": {\"exit_code\": 0, \"stdout\": {\"contains\": \"hello clispec\"}}}]}"
+      },
+      "expect": {
+        "exit_code": 0,
+        "stdout": {
+          "json": {
+            "subset": {
+              "suite": "inner-pass",
+              "summary": {
+                "total": 1,
+                "passed": 1,
+                "failed": 0,
+                "exit_code": 0
+              }
+            },
+            "fields": {
+              "cases.0.name": "echo-ok",
+              "cases.0.status": "passed",
+              "cases.0.exit_code": 0
+            },
+            "exists": ["summary.duration_ms", "cases.0.duration_ms"],
+            "not_exists": ["cases.0.error"]
+          }
+        },
+        "stderr": {
+          "equals": ""
+        }
+      }
+    },
+    {
+      "name": "failing-suite-text-report-exit-1",
+      "args": ["fail_suite.json", "--format", "text"],
+      "files": {
+        "fail_suite.json": "{\"name\": \"inner-fail\", \"cases\": [{\"name\": \"bad-exit\", \"command\": [\"python3\", \"-c\", \"import sys; sys.exit(3)\"], \"expect\": {\"exit_code\": 0}}]}"
+      },
+      "expect": {
+        "exit_code": 1,
+        "stdout": {
+          "contains": [
+            "Suite: inner-fail",
+            "[FAIL] bad-exit",
+            "exit_code: expected 0, got 3",
+            "Summary: 0 passed, 1 failed, 1 total"
+          ],
+          "not_regex": "\\[PASS\\]"
+        },
+        "stderr": {
+          "equals": ""
+        }
+      }
+    },
+    {
+      "name": "missing-suite-file-exit-2",
+      "args": ["does-not-exist.json"],
+      "expect": {
+        "exit_code": 2,
+        "stdout": {
+          "equals": ""
+        },
+        "stderr": {
+          "contains": "suite file not found"
+        }
+      }
+    },
+    {
+      "name": "invalid-json-suite-exit-2",
+      "args": ["broken.json"],
+      "files": {
+        "broken.json": "{not valid json"
+      },
+      "expect": {
+        "exit_code": 2,
+        "stdout": {
+          "equals": ""
+        },
+        "stderr": {
+          "contains": "invalid JSON"
+        }
+      }
+    },
+    {
+      "name": "filter-selects-single-case",
+      "args": ["multi.json", "--format", "json", "--filter", "beta"],
+      "files": {
+        "multi.json": "{\"name\": \"multi\", \"command\": [\"python3\", \"-c\", \"print('ok')\"], \"cases\": [{\"name\": \"alpha\", \"expect\": {\"exit_code\": 0}}, {\"name\": \"beta\", \"expect\": {\"exit_code\": 0}}]}"
+      },
+      "expect": {
+        "exit_code": 0,
+        "stdout": {
+          "json": {
+            "fields": {
+              "summary.total": 1,
+              "summary.passed": 1,
+              "cases.0.name": "beta"
+            }
+          }
+        }
+      }
+    }
+  ]
+}
