@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "datamask"
+version = "0.1.0"
+description = "Deterministic stdlib-only Python 3 CLI for masking PII in JSON, JSONL, and CSV files."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+datamask = "datamask.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["datamask*"]
