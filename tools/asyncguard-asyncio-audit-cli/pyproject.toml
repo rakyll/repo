@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "asyncguard"
+version = "0.1.0"
+description = "Static AST-based asyncio bug auditor for Python packages"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+asyncguard = "asyncguard.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["asyncguard*"]
