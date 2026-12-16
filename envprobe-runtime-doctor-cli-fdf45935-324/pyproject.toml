@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "envprobe"
+version = "0.1.0"
+description = "Stdlib Python CLI that probes local dev/CI runtimes, disk/cache bloat, and writable paths."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+envprobe = "envprobe.cli:main"
