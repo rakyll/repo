@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "testgap"
+version = "0.1.0"
+description = "Stdlib Python CLI using ast to map Python modules and public symbols against test_*.py files."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+testgap = "testgap.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["testgap*"]
