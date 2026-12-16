@@ -1,0 +1,18 @@
+{
+  "bounds": { "x": 0, "y": 0, "width": 1000, "height": 800 },
+  "units": "cm",
+  "min_walkway": 60,
+  "rooms": [
+    { "id": "living_room", "name": "Living Room", "x": 0, "y": 0, "width": 600, "height": 800 },
+    { "id": "bedroom", "name": "Bedroom", "x": 600, "y": 0, "width": 400, "height": 800 }
+  ],
+  "furniture": [
+    { "id": "sofa", "room_id": "living_room", "x": 40, "y": 100, "width": 220, "height": 90 },
+    { "id": "coffee_table", "room_id": "living_room", "x": 80, "y": 270, "width": 120, "height": 60 },
+    { "id": "bed", "room_id": "bedroom", "x": 700, "y": 100, "width": 160, "height": 200 }
+  ],
+  "openings": [
+    { "id": "front_door", "type": "door", "x": 250, "y": 0, "width": 90, "height": 10, "swing_direction": "south", "clearance_depth": 80 },
+    { "id": "living_window", "type": "window", "x": 0, "y": 400, "width": 10, "height": 140, "swing_direction": "east", "clearance_depth": 40 }
+  ]
+}

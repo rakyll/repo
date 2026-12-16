@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "plancheck"
+version = "0.1.0"
+description = "Stdlib-only 2D JSON floorplan spatial linter CLI complementing floorplan-svg-area-cli"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+plancheck = "plancheck.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["plancheck*"]
