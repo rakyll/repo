@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "apidiff"
+version = "0.1.0"
+description = "Stdlib-only Python 3 CLI that uses AST analysis to detect breaking public API changes and recommend semver bumps."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+apidiff = "apidiff.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["apidiff*"]
