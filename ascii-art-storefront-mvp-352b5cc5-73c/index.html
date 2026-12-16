@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MONOGRAPH // ASCII Art Storefront MVP</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">MONOGRAPH <span class="brand-sub">// ASCII ART STOREFRONT</span></a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#catalog" data-filter-link="all">Catalog (15)</a>
+        <a href="#prints" data-filter-link="print">Prints (10)</a>
+        <a href="#packs" data-filter-link="pack">Digital Packs (5)</a>
+        <a href="licensing.html">Licensing</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="eyebrow">LAUNCH CATALOG · 80-COLUMN UTF-8 · PRINT-READY SVG &amp; 300 DPI PNG</p>
+      <h1>Curated Monospace Prints &amp; Themed Digital Packs</h1>
+      <p class="hero-copy">
+        15 original UTF-8 ASCII art editions—10 archival monospace prints and 5 modular digital packs.
+        Every piece is verified to render cleanly at 80-column monospace width and includes print-ready
+        vector SVG, 300 DPI PNG, and bundled ZIP downloads.
+      </p>
+      <div class="hero-meta">
+        <span><strong>10</strong> Monospace Prints</span>
+        <span><strong>5</strong> Digital Packs</span>
+        <span><strong>80ch</strong> Strict UTF-8 Width</span>
+        <span><a href="licensing.html#personal">Personal</a> · <a href="licensing.html#commercial">Commercial</a> · <a href="licensing.html#extended">Extended</a></span>
+      </div>
+    </section>
+
+    <section id="catalog" class="catalog-controls" aria-label="Catalog Filters">
+      <div class="filter-tabs" role="tablist">
+        <button class="tab-btn active" data-category="all" role="tab" aria-selected="true">All Pieces (15)</button>
+        <button class="tab-btn" data-category="print" role="tab" aria-selected="false">Monospace Prints (10)</button>
+        <button class="tab-btn" data-category="pack" role="tab" aria-selected="false">Digital Packs (5)</button>
+      </div>
+      <div class="search-wrap">
+        <label for="catalog-search" class="sr-only">Search catalog</label>
+        <input id="catalog-search" type="search" placeholder="Search title, tag, or slug..." autocomplete="off" />
+      </div>
+    </section>
+
+    <section id="catalog-grid" class="catalog-grid" aria-live="polite">
+      <p class="loading-msg">Loading curated 15-piece catalog...</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>MONOGRAPH // ASCII Art Storefront</strong>
+        <p class="muted">All 15 pieces verified UTF-8 at ≤ 80 monospace columns.</p>
+      </div>
+      <div class="footer-links">
+        <a href="licensing.html#personal">Personal License</a>
+        <a href="licensing.html#commercial">Commercial License</a>
+        <a href="licensing.html#extended">Extended License</a>
+        <a href="catalog/manifest.json">Catalog Manifest (JSON)</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 80-Column Monospace Preview Modal -->
+  <div id="preview-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="preview-title">
+    <div class="modal-backdrop" data-close-modal="preview"></div>
+    <div class="modal-panel modal-wide">
+      <div class="modal-header">
+        <div>
+          <span id="preview-badge" class="badge">Print</span>
+          <h2 id="preview-title">Piece Title</h2>
+        </div>
+        <div class="modal-actions">
+          <button id="toggle-paper-btn" class="btn btn-secondary" type="button">Light Paper</button>
+          <button id="copy-utf8-btn" class="btn btn-secondary" type="button">Copy UTF-8</button>
+          <button class="btn btn-ghost" type="button" data-close-modal="preview" aria-label="Close preview">✕</button>
+        </div>
+      </div>
+      <div class="preview-stage">
+        <pre id="preview-canvas" class="ascii-canvas"></pre>
+      </div>
+      <div class="modal-footer">
+        <span id="preview-dims" class="muted">80 cols × 20 rows · UTF-8</span>
+        <a id="preview-checkout-link" class="btn btn-primary" href="#checkout">Checkout &amp; Download</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Checkout & Download Modal -->
+  <div id="checkout-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="checkout-title">
+    <div class="modal-backdrop" data-close-modal="checkout"></div>
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <span id="checkout-badge" class="badge">Checkout</span>
+          <h2 id="checkout-title">Piece Checkout</h2>
+        </div>
+        <button class="btn btn-ghost" type="button" data-close-modal="checkout" aria-label="Close checkout">✕</button>
+      </div>
+
+      <p id="checkout-desc" class="muted"></p>
+
+      <div class="tier-selector" role="radiogroup" aria-label="Licensing Tier">
+        <label class="tier-option">
+          <input type="radio" name="license-tier" value="personal" checked />
+          <span class="tier-info">
+            <strong>Personal License</strong>
+            <small>Single-seat prints &amp; non-commercial use (<a href="licensing.html#personal">terms</a>)</small>
+          </span>
+          <span class="tier-price" id="price-personal">$14</span>
+        </label>
+        <label class="tier-option">
+          <input type="radio" name="license-tier" value="commercial" />
+          <span class="tier-info">
+            <strong>Commercial License</strong>
+            <small>Up to 10 seats, apps, web &amp; editorial (<a href="licensing.html#commercial">terms</a>)</small>
+          </span>
+          <span class="tier-price" id="price-commercial">$38</span>
+        </label>
+        <label class="tier-option">
+          <input type="radio" name="license-tier" value="extended" />
+          <span class="tier-info">
+            <strong>Extended License</strong>
+            <small>Unlimited seats, merch &amp; redistribution (<a href="licensing.html#extended">terms</a>)</small>
+          </span>
+          <span class="tier-price" id="price-extended">$95</span>
+        </label>
+      </div>
+
+      <div class="checkout-summary">
+        <div>
+          <span class="muted">Selected Total</span>
+          <strong id="checkout-total" class="total-price">$14</strong>
+        </div>
+        <button id="complete-checkout-btn" class="btn btn-primary" type="button">Complete Instant Checkout</button>
+      </div>
+
+      <div id="checkout-confirmation" class="confirmation-box hidden">
+        <p class="confirm-status">✓ Order Confirmed — Your print-ready exports &amp; UTF-8 bundle are ready:</p>
+        <div class="download-grid">
+          <a id="dl-zip" class="btn btn-primary" href="#" download>Download Full Bundle (.zip)</a>
+          <a id="dl-svg" class="btn btn-secondary" href="#" download>Print-Ready Vector (.svg)</a>
+          <a id="dl-png" class="btn btn-secondary" href="#" download>300 DPI Print (.png)</a>
+          <a id="dl-txt" class="btn btn-secondary" href="#" download>UTF-8 Source (.txt)</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

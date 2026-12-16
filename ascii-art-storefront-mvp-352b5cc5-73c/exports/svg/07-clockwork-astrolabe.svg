@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="194.73mm" height="131.23mm" viewBox="0 0 736.0 496">
+  <style>
+    .bg { fill: #0f1115; }
+    .panel { fill: #161a21; stroke: #2e3644; stroke-width: 1; }
+    text { font-family: "JetBrains Mono", "Fira Code", "SFMono-Regular", Consolas, monospace; font-size: 14px; fill: #e8ecf4; }
+    .meta { font-size: 10px; fill: #7dd3fc; }
+  </style>
+  <rect class="bg" x="0" y="0" width="736.0" height="496" />
+  <rect class="panel" x="12" y="12" width="712.0" height="472" rx="6" />
+  <text x="32" y="36" xml:space="preserve">╔══════════════════════════════════════════════════════════════════════════════╗</text>
+  <text x="32" y="56" xml:space="preserve">║                     CLOCKWORK ASTROLABE  //  CALIBRATED                      ║</text>
+  <text x="32" y="76" xml:space="preserve">╠══════════════════════════════════════════════════════════════════════════════╣</text>
+  <text x="32" y="96" xml:space="preserve">║                               ╭───╮                                          ║</text>
+  <text x="32" y="116" xml:space="preserve">║                               │ ◎ │                                          ║</text>
+  <text x="32" y="136" xml:space="preserve">║                           ╭───┴───┴───╮                                      ║</text>
+  <text x="32" y="156" xml:space="preserve">║                       ╭───╯  ✦  │  ✦  ╰───╮                                  ║</text>
+  <text x="32" y="176" xml:space="preserve">║                     ╭─╯   ╭─────┼─────╮   ╰─╮                                ║</text>
+  <text x="32" y="196" xml:space="preserve">║                    ╱    ╭─╯  ╲  │  ╱  ╰─╮    ╲                               ║</text>
+  <text x="32" y="216" xml:space="preserve">║                   │    ╱    ╭───┴───╮    ╲    │                              ║</text>
+  <text x="32" y="236" xml:space="preserve">║                   │───┼────│   ◉   │────┼───│                                ║</text>
+  <text x="32" y="256" xml:space="preserve">║                   │    ╲    ╰───┬───╯    ╱    │                              ║</text>
+  <text x="32" y="276" xml:space="preserve">║                    ╲    ╰─╮  ╱  │  ╲  ╭─╯    ╱                               ║</text>
+  <text x="32" y="296" xml:space="preserve">║                     ╰─╮   ╰─────┼─────╯   ╭─╯                                ║</text>
+  <text x="32" y="316" xml:space="preserve">║                       ╰───╮  ✧  │  ✧  ╭───╯                                  ║</text>
+  <text x="32" y="336" xml:space="preserve">║                   ┌──┐    ╰───────────╯    ┌──┐                              ║</text>
+  <text x="32" y="356" xml:space="preserve">║                 ──┤◎ ├───┐             ┌───┤ ◎├──                            ║</text>
+  <text x="32" y="376" xml:space="preserve">║                   └──┘   └─────────────┘   └──┘                              ║</text>
+  <text x="32" y="396" xml:space="preserve">║                       [ XII · III · VI · IX ]                                ║</text>
+  <text x="32" y="416" xml:space="preserve">╚══════════════════════════════════════════════════════════════════════════════╝</text>
+  <text class="meta" x="32" y="482">Clockwork Astrolabe // Monospace Print // 80-COL UTF-8</text>
+</svg>

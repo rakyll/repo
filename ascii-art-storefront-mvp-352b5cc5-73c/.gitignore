@@ -1,0 +1,6 @@
+.ax/
+.gemini/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store

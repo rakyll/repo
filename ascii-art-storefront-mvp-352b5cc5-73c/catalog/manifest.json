@@ -1,0 +1,438 @@
+{
+  "storefront": "MONOGRAPH // ASCII Art Storefront",
+  "version": "1.0.0",
+  "encoding": "utf-8",
+  "max_columns": 80,
+  "licensing_tiers": [
+    {
+      "id": "personal",
+      "name": "Personal License",
+      "anchor": "licensing.html#personal",
+      "summary": "Single-seat personal prints, desktop wallpapers, and non-commercial dotfiles."
+    },
+    {
+      "id": "commercial",
+      "name": "Commercial License",
+      "anchor": "licensing.html#commercial",
+      "summary": "Up to 10 seats, commercial apps, websites, editorial publications, and client work."
+    },
+    {
+      "id": "extended",
+      "name": "Extended License",
+      "anchor": "licensing.html#extended",
+      "summary": "Unlimited seats, physical merchandise runs, and redistribution in templates/themes."
+    }
+  ],
+  "counts": {
+    "total": 15,
+    "prints": 10,
+    "packs": 5
+  },
+  "items": [
+    {
+      "id": "01-orbital-observatory",
+      "slug": "orbital-observatory",
+      "title": "Orbital Observatory",
+      "category": "print",
+      "category_label": "Monospace Print",
+      "description": "A domed observatory beneath concentric orbital rings and starfields.",
+      "tags": [
+        "space",
+        "architecture",
+        "celestial",
+        "80-col"
+      ],
+      "rows": 22,
+      "cols": 80,
+      "pricing": {
+        "personal": 14,
+        "commercial": 38,
+        "extended": 95
+      },
+      "assets": {
+        "txt": "catalog/pieces/01-orbital-observatory.txt",
+        "svg": "exports/svg/01-orbital-observatory.svg",
+        "png": "exports/png/01-orbital-observatory.png",
+        "zip": "exports/zip/01-orbital-observatory.zip"
+      }
+    },
+    {
+      "id": "02-cyber-torii",
+      "slug": "cyber-torii",
+      "title": "Cyber Torii",
+      "category": "print",
+      "category_label": "Monospace Print",
+      "description": "Neon-lit torii gate standing in digital rain with mirrored water reflections.",
+      "tags": [
+        "cyberpunk",
+        "architecture",
+        "rain",
+        "japan"
+      ],
+      "rows": 20,
+      "cols": 80,
+      "pricing": {
+        "personal": 14,
+        "commercial": 38,
+        "extended": 95
+      },
+      "assets": {
+        "txt": "catalog/pieces/02-cyber-torii.txt",
+        "svg": "exports/svg/02-cyber-torii.svg",
+        "png": "exports/png/02-cyber-torii.png",
+        "zip": "exports/zip/02-cyber-torii.zip"
+      }
+    },
+    {
+      "id": "03-brutalist-monolith",
+      "slug": "brutalist-monolith",
+      "title": "Brutalist Monolith",
+      "category": "print",
+      "category_label": "Monospace Print",
+      "description": "Cantilevered concrete towers cast in sharp sunlit and shadowed block tones.",
+      "tags": [
+        "brutalist",
+        "concrete",
+        "geometry",
+        "monolith"
+      ],
+      "rows": 21,
+      "cols": 80,
+      "pricing": {
+        "personal": 16,
+        "commercial": 42,
+        "extended": 110
+      },
+      "assets": {
+        "txt": "catalog/pieces/03-brutalist-monolith.txt",
+        "svg": "exports/svg/03-brutalist-monolith.svg",
+        "png": "exports/png/03-brutalist-monolith.png",
+        "zip": "exports/zip/03-brutalist-monolith.zip"
+      }
+    },
+    {
+      "id": "04-terminal-bonsai",
+      "slug": "terminal-bonsai",
+      "title": "Terminal Bonsai",
+      "category": "print",
+      "category_label": "Monospace Print",
+      "description": "Windswept miniature pine rendered in shaded foliage clusters and ceramic pot.",
+      "tags": [
+        "botanical",
+        "zen",
+        "organic",
+        "minimal"
+      ],
+      "rows": 20,
+      "cols": 80,
+      "pricing": {
+        "personal": 14,
+        "commercial": 38,
+        "extended": 95
+      },
+      "assets": {
+        "txt": "catalog/pieces/04-terminal-bonsai.txt",
+        "svg": "exports/svg/04-terminal-bonsai.svg",
+        "png": "exports/png/04-terminal-bonsai.png",
+        "zip": "exports/zip/04-terminal-bonsai.zip"
+      }
+    },
+    {
+      "id": "05-deep-sea-bathysphere",
+      "slug": "deep-sea-bathysphere",
+      "title": "Deep Sea Bathysphere",
+      "category": "print",
+      "category_label": "Monospace Print",
+      "description": "Tethered abyssal diving bell scanning the trench with sonar rings.",
+      "tags": [
+        "ocean",
+        "sci-fi",
+        "sonar",
+        "abyss"
+      ],
+      "rows": 21,
+      "cols": 80,
+      "pricing": {
+        "personal": 15,
+        "commercial": 40,
+        "extended": 100
+      },
+      "assets": {
+        "txt": "catalog/pieces/05-deep-sea-bathysphere.txt",
+        "svg": "exports/svg/05-deep-sea-bathysphere.svg",
+        "png": "exports/png/05-deep-sea-bathysphere.png",
+        "zip": "exports/zip/05-deep-sea-bathysphere.zip"
+      }
+    },
+    {
+      "id": "06-synthwave-horizon",
+      "slug": "synthwave-horizon",
+      "title": "Synthwave Horizon",
+      "category": "print",
+      "category_label": "Monospace Print",
+      "description": "Scanline sun setting behind twin peaks above an infinite perspective grid.",
+      "tags": [
+        "retro",
+        "synthwave",
+        "grid",
+        "sunset"
+      ],
+      "rows": 20,
+      "cols": 80,
+      "pricing": {
+        "personal": 16,
+        "commercial": 42,
+        "extended": 110
+      },
+      "assets": {
+        "txt": "catalog/pieces/06-synthwave-horizon.txt",
+        "svg": "exports/svg/06-synthwave-horizon.svg",
+        "png": "exports/png/06-synthwave-horizon.png",
+        "zip": "exports/zip/06-synthwave-horizon.zip"
+      }
+    },
+    {
+      "id": "07-clockwork-astrolabe",
+      "slug": "clockwork-astrolabe",
+      "title": "Clockwork Astrolabe",
+      "category": "print",
+      "category_label": "Monospace Print",
+      "description": "Precision celestial dial with interlocking gears and meridian arcs.",
+      "tags": [
+        "clockwork",
+        "astronomy",
+        "brass",
+        "instrument"
+      ],
+      "rows": 20,
+      "cols": 80,
+      "pricing": {
+        "personal": 16,
+        "commercial": 42,
+        "extended": 110
+      },
+      "assets": {
+        "txt": "catalog/pieces/07-clockwork-astrolabe.txt",
+        "svg": "exports/svg/07-clockwork-astrolabe.svg",
+        "png": "exports/png/07-clockwork-astrolabe.png",
+        "zip": "exports/zip/07-clockwork-astrolabe.zip"
+      }
+    },
+    {
+      "id": "08-alpine-switchback",
+      "slug": "alpine-switchback",
+      "title": "Alpine Switchback",
+      "category": "print",
+      "category_label": "Monospace Print",
+      "description": "Jagged ridge line with timberline pines and a winding switchback ascent.",
+      "tags": [
+        "mountain",
+        "landscape",
+        "trail",
+        "nature"
+      ],
+      "rows": 20,
+      "cols": 80,
+      "pricing": {
+        "personal": 14,
+        "commercial": 38,
+        "extended": 95
+      },
+      "assets": {
+        "txt": "catalog/pieces/08-alpine-switchback.txt",
+        "svg": "exports/svg/08-alpine-switchback.svg",
+        "png": "exports/png/08-alpine-switchback.png",
+        "zip": "exports/zip/08-alpine-switchback.zip"
+      }
+    },
+    {
+      "id": "09-quantum-lattice",
+      "slug": "quantum-lattice",
+      "title": "Quantum Lattice",
+      "category": "print",
+      "category_label": "Monospace Print",
+      "description": "Isometric 3D node matrix illustrating coupled lattice states.",
+      "tags": [
+        "isometric",
+        "math",
+        "lattice",
+        "abstract"
+      ],
+      "rows": 20,
+      "cols": 80,
+      "pricing": {
+        "personal": 15,
+        "commercial": 40,
+        "extended": 100
+      },
+      "assets": {
+        "txt": "catalog/pieces/09-quantum-lattice.txt",
+        "svg": "exports/svg/09-quantum-lattice.svg",
+        "png": "exports/png/09-quantum-lattice.png",
+        "zip": "exports/zip/09-quantum-lattice.zip"
+      }
+    },
+    {
+      "id": "10-midnight-locomotive",
+      "slug": "midnight-locomotive",
+      "title": "Midnight Locomotive",
+      "category": "print",
+      "category_label": "Monospace Print",
+      "description": "Steam express crossing a steel trestle viaduct under a crescent moon.",
+      "tags": [
+        "train",
+        "night",
+        "bridge",
+        "vintage"
+      ],
+      "rows": 19,
+      "cols": 80,
+      "pricing": {
+        "personal": 16,
+        "commercial": 42,
+        "extended": 110
+      },
+      "assets": {
+        "txt": "catalog/pieces/10-midnight-locomotive.txt",
+        "svg": "exports/svg/10-midnight-locomotive.svg",
+        "png": "exports/png/10-midnight-locomotive.png",
+        "zip": "exports/zip/10-midnight-locomotive.zip"
+      }
+    },
+    {
+      "id": "11-pack-cli-banners",
+      "slug": "pack-cli-banners",
+      "title": "CLI Banner & Header Pack",
+      "category": "pack",
+      "category_label": "Themed Digital Pack",
+      "description": "12 modular terminal headers, status badges, and double-line section dividers.",
+      "tags": [
+        "pack",
+        "cli",
+        "banners",
+        "badges"
+      ],
+      "rows": 16,
+      "cols": 80,
+      "pricing": {
+        "personal": 22,
+        "commercial": 58,
+        "extended": 145
+      },
+      "assets": {
+        "txt": "catalog/pieces/11-pack-cli-banners.txt",
+        "svg": "exports/svg/11-pack-cli-banners.svg",
+        "png": "exports/png/11-pack-cli-banners.png",
+        "zip": "exports/zip/11-pack-cli-banners.zip"
+      }
+    },
+    {
+      "id": "12-pack-ui-wireframes",
+      "slug": "pack-ui-wireframes",
+      "title": "TUI Wireframe Kit",
+      "category": "pack",
+      "category_label": "Themed Digital Pack",
+      "description": "Split-pane terminal UI layouts, modals, tables, and navigation rails.",
+      "tags": [
+        "pack",
+        "tui",
+        "wireframe",
+        "dashboard"
+      ],
+      "rows": 16,
+      "cols": 80,
+      "pricing": {
+        "personal": 24,
+        "commercial": 64,
+        "extended": 160
+      },
+      "assets": {
+        "txt": "catalog/pieces/12-pack-ui-wireframes.txt",
+        "svg": "exports/svg/12-pack-ui-wireframes.svg",
+        "png": "exports/png/12-pack-ui-wireframes.png",
+        "zip": "exports/zip/12-pack-ui-wireframes.zip"
+      }
+    },
+    {
+      "id": "13-pack-dungeon-tiles",
+      "slug": "pack-dungeon-tiles",
+      "title": "Roguelike Dungeon Tileset",
+      "category": "pack",
+      "category_label": "Themed Digital Pack",
+      "description": "Box-drawn chambers, corridors, secret doors, torches, and chest sprites.",
+      "tags": [
+        "pack",
+        "roguelike",
+        "games",
+        "tileset"
+      ],
+      "rows": 15,
+      "cols": 80,
+      "pricing": {
+        "personal": 20,
+        "commercial": 54,
+        "extended": 135
+      },
+      "assets": {
+        "txt": "catalog/pieces/13-pack-dungeon-tiles.txt",
+        "svg": "exports/svg/13-pack-dungeon-tiles.svg",
+        "png": "exports/png/13-pack-dungeon-tiles.png",
+        "zip": "exports/zip/13-pack-dungeon-tiles.zip"
+      }
+    },
+    {
+      "id": "14-pack-celestial-glyphs",
+      "slug": "pack-celestial-glyphs",
+      "title": "Celestial & Astrological Glyphs",
+      "category": "pack",
+      "category_label": "Themed Digital Pack",
+      "description": "Lunar cycle sequences, star medallions, and constellation chart frames.",
+      "tags": [
+        "pack",
+        "celestial",
+        "moon",
+        "constellation"
+      ],
+      "rows": 15,
+      "cols": 80,
+      "pricing": {
+        "personal": 22,
+        "commercial": 58,
+        "extended": 145
+      },
+      "assets": {
+        "txt": "catalog/pieces/14-pack-celestial-glyphs.txt",
+        "svg": "exports/svg/14-pack-celestial-glyphs.svg",
+        "png": "exports/png/14-pack-celestial-glyphs.png",
+        "zip": "exports/zip/14-pack-celestial-glyphs.zip"
+      }
+    },
+    {
+      "id": "15-pack-botanical-borders",
+      "slug": "pack-botanical-borders",
+      "title": "Botanical Frame & Border Pack",
+      "category": "pack",
+      "category_label": "Themed Digital Pack",
+      "description": "Ornate corner flourishes, vine dividers, and editorial monograph frames.",
+      "tags": [
+        "pack",
+        "botanical",
+        "borders",
+        "ornament"
+      ],
+      "rows": 15,
+      "cols": 80,
+      "pricing": {
+        "personal": 20,
+        "commercial": 54,
+        "extended": 135
+      },
+      "assets": {
+        "txt": "catalog/pieces/15-pack-botanical-borders.txt",
+        "svg": "exports/svg/15-pack-botanical-borders.svg",
+        "png": "exports/png/15-pack-botanical-borders.png",
+        "zip": "exports/zip/15-pack-botanical-borders.zip"
+      }
+    }
+  ]
+}
