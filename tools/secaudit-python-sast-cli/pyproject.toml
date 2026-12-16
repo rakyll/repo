@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "secaudit"
+version = "0.1.0"
+description = "Stdlib-only Python 3 AST static security analyzer for unsafe sinks"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+secaudit = "secaudit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["secaudit*"]
