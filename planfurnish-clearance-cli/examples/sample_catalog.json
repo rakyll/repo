@@ -1,0 +1,64 @@
+{
+  "living": [
+    {
+      "id": "sofa_3seat",
+      "name": "3-Seat Sofa",
+      "width": 2.1,
+      "height": 0.95,
+      "clearance": 0.9,
+      "wall_preferred": true,
+      "color": "#8ecae6"
+    },
+    {
+      "id": "tv_console",
+      "name": "TV Console",
+      "width": 1.6,
+      "height": 0.45,
+      "clearance": 0.9,
+      "wall_preferred": true,
+      "color": "#a8dadc"
+    }
+  ],
+  "bedroom": [
+    {
+      "id": "queen_bed",
+      "name": "Queen Bed",
+      "width": 1.6,
+      "height": 2.1,
+      "clearance": 0.9,
+      "wall_preferred": true,
+      "color": "#bde0fe"
+    },
+    {
+      "id": "wardrobe",
+      "name": "Wardrobe",
+      "width": 1.2,
+      "height": 0.6,
+      "clearance": 0.9,
+      "wall_preferred": true,
+      "color": "#cdb4db"
+    }
+  ],
+  "kitchen": [
+    {
+      "id": "kitchen_counter",
+      "name": "Countertop",
+      "width": 2.4,
+      "height": 0.65,
+      "clearance": 0.9,
+      "wall_preferred": true,
+      "color": "#ffd166"
+    }
+  ],
+  "bathroom": [
+    {
+      "id": "vanity",
+      "name": "Vanity",
+      "width": 0.9,
+      "height": 0.5,
+      "clearance": 0.9,
+      "wall_preferred": true,
+      "color": "#90e0ef"
+    }
+  ]
+}

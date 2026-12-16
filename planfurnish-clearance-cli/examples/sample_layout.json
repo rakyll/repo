@@ -1,0 +1,91 @@
+{
+  "units": "m",
+  "min_walkway": 0.9,
+  "bounds": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 10.0,
+    "height": 8.0
+  },
+  "rooms": [
+    {
+      "id": "living_1",
+      "name": "Living Room",
+      "type": "living",
+      "x": 0.0,
+      "y": 0.0,
+      "width": 6.0,
+      "height": 5.0
+    },
+    {
+      "id": "bedroom_1",
+      "name": "Primary Bedroom",
+      "type": "bedroom",
+      "x": 6.0,
+      "y": 0.0,
+      "width": 4.0,
+      "height": 5.0
+    },
+    {
+      "id": "kitchen_1",
+      "name": "Kitchen",
+      "type": "kitchen",
+      "x": 0.0,
+      "y": 5.0,
+      "width": 6.0,
+      "height": 3.0
+    },
+    {
+      "id": "bath_1",
+      "name": "Bathroom",
+      "type": "bathroom",
+      "x": 6.0,
+      "y": 5.0,
+      "width": 4.0,
+      "height": 3.0
+    }
+  ],
+  "openings": [
+    {
+      "id": "front_door",
+      "type": "door",
+      "room_id": "living_1",
+      "x": 0.5,
+      "y": 0.0,
+      "width": 0.9,
+      "orientation": "horizontal",
+      "swing": "south"
+    },
+    {
+      "id": "bed_door",
+      "type": "door",
+      "room_id": "bedroom_1",
+      "x": 6.0,
+      "y": 2.0,
+      "width": 0.9,
+      "orientation": "vertical",
+      "swing": "east"
+    },
+    {
+      "id": "bath_door",
+      "type": "door",
+      "room_id": "bath_1",
+      "x": 6.0,
+      "y": 5.5,
+      "width": 0.8,
+      "orientation": "vertical",
+      "swing": "east"
+    },
+    {
+      "id": "living_win",
+      "type": "window",
+      "room_id": "living_1",
+      "x": 2.5,
+      "y": 0.0,
+      "width": 1.8,
+      "orientation": "horizontal",
+      "swing": "none"
+    }
+  ],
+  "furniture": []
+}

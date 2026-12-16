@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "planfurnish-clearance-cli"
+version = "0.1.0"
+description = "Stdlib Python 3 CLI for placing and validating room-typed furniture and clearances on 2D JSON house layouts."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+planfurnish = "planfurnish.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["planfurnish*"]
