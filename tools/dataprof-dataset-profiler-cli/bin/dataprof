@@ -1,0 +1,15 @@
+#!/usr/bin/env python3
+"""Executable wrapper for DataProf CLI."""
+
+from pathlib import Path
+import sys
+
+# Ensure repository root is on sys.path when invoked directly as bin/dataprof
+_REPO_ROOT = str(Path(__file__).resolve().parent.parent)
+if _REPO_ROOT not in sys.path:
+    sys.path.insert(0, _REPO_ROOT)
+
+from dataprof.cli import main  # noqa: E402
+
+if __name__ == "__main__":
+    raise SystemExit(main())
