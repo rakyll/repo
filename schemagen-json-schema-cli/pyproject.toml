@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "schemagen"
+version = "0.1.0"
+description = "Stdlib Python 3 CLI that infers JSON Schema (Draft 2020-12) from sample JSON, JSONL, or CSV files"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+schemagen = "schemagen.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["schemagen*"]
