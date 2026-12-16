@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "errguard"
+version = "0.1.0"
+description = "Stdlib AST-based CLI to audit Python packages for exception-handling anti-patterns."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+errguard = "errguard.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["errguard*"]
