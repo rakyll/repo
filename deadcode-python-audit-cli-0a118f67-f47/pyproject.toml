@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deadcode"
+version = "0.1.0"
+description = "Stdlib-only Python CLI using ast to scan Python packages for unused imports, unreferenced functions/classes, and orphaned modules."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+deadcode = "deadcode.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["deadcode*"]
