@@ -1,0 +1,93 @@
+[rocket] Orbital Launch (space) - A sleek spacecraft lifting off on twin plumes of fire.
+        /\
+       /  \
+      | () |
+      |    |
+     /| /\ |\
+    /_|____|_\
+      / || \
+     /  ||  \
+    ( * ** * )
+     \  ||  /
+      '~~~~'
+
+[lighthouse] Coastal Beacon (architecture) - A stone lighthouse sweeping its beam across dark waves.
+         _
+        /_\
+     ---(*)---   . . .
+        | |
+        |#|
+       /   \
+      |  #  |
+      |     |
+     /   #   \
+~^~^~|_______|~^~^~
+  ~^~  ~^~^~  ~^~
+
+[cat] Curious Whiskers (animals) - An alert house cat perched and watching the room.
+   /\_/\
+  ( o.o )
+  => ^ <=
+  /  _  \
+ |  | |  |
+ |__| |__|
+  (_) (_)
+
+[mountains] Alpine Dawn (nature) - Snow-capped peaks rising above a quiet pine valley.
+          *
+      /\      /\
+     /  \    /  \   /\
+    / /\ \  / /\ \ /  \
+   / /  \ \/ /  \ / /\ \
+  /_/____\__/____\_/  \_\
+   ^  ^   ^   ^  ^   ^
+
+[coffee] Morning Brew (objects) - A steaming mug of freshly poured coffee on a saucer.
+     ( (
+      ) )
+   ........
+   |      |]
+   \      /
+    `----'
+  ============
+
+[owl] Night Watch (animals) - A horned owl perched silently on a midnight branch.
+   ,___,
+   (O,O)
+   /)  )
+  (_)_(_)
+===="="====
+
+[sailboat] Harbor Breeze (objects) - A single-masted sailboat gliding over gentle swells.
+        |
+       /|\
+      / | \
+     /  |  \
+    /___|___\
+  \___________/
+~^~^~^~^~^~^~^~^~
+
+[castle] Highland Keep (architecture) - A fortified stone keep with twin battlements and gate.
+  |_|_|       |_|_|
+  |   |_______|   |
+  |   |       |   |
+  | # |  ___  | # |
+  |   | | | | |   |
+__|___|_|_|_|_|___|__
+
+[compass] True North (objects) - A classic mariner compass rose pointing north.
+       N
+       |
+    \  |  /
+  W ---+--- E
+    /  |  \
+       |
+       S
+
+[saturn] Ringed Giant (space) - A ringed planet drifting through a field of stars.
+   .        *
+      .---.
+  .--/     \--.
+ (   \     /   )
+  `--\_____/--'
+    *       .

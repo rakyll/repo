@@ -1,0 +1,10 @@
+ 1. rocket       | Orbital Launch     | space        | 14x11 | A sleek spacecraft lifting off on twin plumes of fire.
+ 2. lighthouse   | Coastal Beacon     | architecture | 22x11 | A stone lighthouse sweeping its beam across dark waves.
+ 3. cat          | Curious Whiskers   | animals      | 10x7 | An alert house cat perched and watching the room.
+ 4. mountains    | Alpine Dawn        | nature       | 25x7 | Snow-capped peaks rising above a quiet pine valley.
+ 5. coffee       | Morning Brew       | objects      | 14x7 | A steaming mug of freshly poured coffee on a saucer.
+ 6. owl          | Night Watch        | animals      | 11x5 | A horned owl perched silently on a midnight branch.
+ 7. sailboat     | Harbor Breeze      | objects      | 17x7 | A single-masted sailboat gliding over gentle swells.
+ 8. castle       | Highland Keep      | architecture | 21x6 | A fortified stone keep with twin battlements and gate.
+ 9. compass      | True North         | objects      | 13x7 | A classic mariner compass rose pointing north.
+10. saturn       | Ringed Giant       | space        | 16x6 | A ringed planet drifting through a field of stars.
