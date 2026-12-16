@@ -7,7 +7,7 @@ A zero-dependency, Python 3 standard-library CLI (`typecov`) that audits Python 
 - `Any` and `typing.Any` / `typing_extensions.Any` usage
 - `# type: ignore` comments (ignoring false positives inside string literals)
 
-`typecov` complements `pymetrics-complexity-cli` by providing lightweight, offline type-hint coverage reporting and CI threshold enforcement.
+`typecov` complements `tools/pymetrics-complexity-cli` by providing lightweight, offline type-hint coverage reporting and CI threshold enforcement.
 
 ## Requirements
 

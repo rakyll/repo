@@ -1,6 +1,6 @@
 # FlakeGuard (`flakeguard`)
 
-A zero-dependency, Python standard-library-only CLI that uses `ast` to scan Python test files and directories for common flakiness and determinism hazards. Designed to complement `testgap-python-audit-cli`.
+A zero-dependency, Python standard-library-only CLI that uses `ast` to scan Python test files and directories for common flakiness and determinism hazards. Designed to complement `tools/testgap-python-audit-cli`.
 
 ## Requirements
 

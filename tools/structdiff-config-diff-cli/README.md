@@ -1,6 +1,6 @@
 # structdiff
 
-A zero-dependency, Python 3.11+ standard-library CLI (`structdiff`) for semantic diffs of **JSON**, **TOML**, **INI**, and **CSV** files by key/row path rather than raw text lines. Designed to complement `patchsplit-diff-chunker-cli`.
+A zero-dependency, Python 3.11+ standard-library CLI (`structdiff`) for semantic diffs of **JSON**, **TOML**, **INI**, and **CSV** files by key/row path rather than raw text lines. Designed to complement `tools/patchsplit-diff-chunker-cli`.
 
 ## Features
 

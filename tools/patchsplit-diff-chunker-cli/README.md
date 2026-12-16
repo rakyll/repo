@@ -2,7 +2,7 @@
 
 A zero-dependency, Python 3 standard-library CLI (`patchsplit`) that parses unified `.patch` and `git diff` streams, strips cache and glob-excluded paths, and splits oversized diffs into ordered, apply-safe chunk files under a configurable `--max-kb` limit (default `512` KiB).
 
-Designed to complement `envprobe-runtime-doctor-cli` in keeping sandbox patches clean, deterministic, and within patch-size budgets.
+Designed to complement `tools/envprobe-runtime-doctor-cli` in keeping sandbox patches clean, deterministic, and within patch-size budgets.
 
 ## Features
 

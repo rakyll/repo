@@ -1,6 +1,6 @@
 # schemagen
 
-A zero-dependency, stdlib-only Python 3 CLI that infers **JSON Schema (Draft 2020-12)** from sample JSON, JSONL, or CSV files. Designed to complement `structdiff-config-diff-cli`.
+A zero-dependency, stdlib-only Python 3 CLI that infers **JSON Schema (Draft 2020-12)** from sample JSON, JSONL, or CSV files. Designed to complement `tools/structdiff-config-diff-cli`.
 
 ## Requirements
 

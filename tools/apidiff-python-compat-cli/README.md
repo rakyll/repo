@@ -2,7 +2,7 @@
 
 `apidiff` is a zero-dependency, Python 3 standard-library CLI tool that uses Python's `ast` module (and `subprocess` for git refs) to compare two Python package trees or git refs for breaking public API changes and recommend semantic version (semver) bumps.
 
-It complements `testgap-python-audit-cli` by focusing on public API compatibility across releases.
+It complements `tools/testgap-python-audit-cli` by focusing on public API compatibility across releases.
 
 ## Features
 

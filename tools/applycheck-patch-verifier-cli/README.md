@@ -2,7 +2,7 @@
 
 Stdlib-only Python 3 CLI that dry-runs unified `.patch` / `git diff` files against a target repository tree to flag new-file/index collisions, missing target files, and hunk context/line mismatches before running `git apply`.
 
-Complementing `envprobe-runtime-doctor-cli`, `applycheck` requires no third-party dependencies and runs offline on Python 3.11+.
+Complementing `tools/envprobe-runtime-doctor-cli`, `applycheck` requires no third-party dependencies and runs offline on Python 3.11+.
 
 ## Usage
 

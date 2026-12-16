@@ -1,6 +1,6 @@
 # releasecheck
 
-`releasecheck` is a zero-dependency, stdlib-only Python 3 CLI (complementing `docdrift-code-doc-linter-cli`) that:
+`releasecheck` is a zero-dependency, stdlib-only Python 3 CLI (complementing `tools/docdrift-code-doc-linter-cli`) that:
 
 1. **Validates `CHANGELOG.md`** against [Keep a Changelog](https://keepachangelog.com/) format, SemVer 2.0.0 ordering, duplicate/empty section checks, and version parity with `pyproject.toml` and git tags.
 2. **Drafts release notes** (`--draft`) from git commit logs (or a commit-subject file) grouped into standard Keep a Changelog categories.

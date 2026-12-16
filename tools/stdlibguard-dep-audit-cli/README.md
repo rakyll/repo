@@ -2,7 +2,7 @@
 
 A zero-dependency, Python standard-library-only CLI that uses Python's `ast` module and `sys.stdlib_module_names` to verify stdlib-only compliance and audit third-party imports against `requirements.txt` and `pyproject.toml` (PEP 621).
 
-Designed to complement `deadcode-python-audit-cli` for lightweight, offline codebase hygiene checks.
+Designed to complement `tools/deadcode-python-audit-cli` for lightweight, offline codebase hygiene checks.
 
 ## Requirements
 
