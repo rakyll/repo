@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "docdrift"
+version = "0.1.0"
+description = "Stdlib Python CLI to detect documentation drift between Python AST/argparse and Markdown docs."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+docdrift = "docdrift.cli:main"
