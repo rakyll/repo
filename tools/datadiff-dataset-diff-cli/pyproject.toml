@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "datadiff"
+version = "0.1.0"
+description = "Stdlib-only Python 3 CLI to diff two CSV or JSONL datasets by key column(s)."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+datadiff = "datadiff.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["datadiff*"]
